@@ -1,0 +1,20 @@
+{
+  "name": "orel-reshka-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for coin flip game",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.39.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": ["telegram", "bot", "game"],
+  "author": "",
+  "license": "ISC"
+}
